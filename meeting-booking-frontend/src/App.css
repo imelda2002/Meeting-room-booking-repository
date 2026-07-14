@@ -1,0 +1,22 @@
+/* Ensure the body doesn't have default browser padding/margin cutting off the edges */
+body, html,#root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100% ;
+    overflow-x: hidden;
+}
+
+/* Sticky footer adjustment */
+.custom-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1030; /* Keeps it on top of other background elements */
+}
+.min-vh-100 {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
